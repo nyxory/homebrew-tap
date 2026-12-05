@@ -5,20 +5,20 @@
 class Nyx < Formula
   desc "CLI for the Nyxory deployment platform"
   homepage "https://nyxory.com"
-  version "0.20.0"
+  version "0.21.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.20.0/nyx-v0.20.0-darwin-amd64.tar.gz"
-      sha256 "f9fa2609ea509e590be5a5b56aadd7091c2670c1198d0ea3d0681935e43ad9c0"
+      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.21.0/nyx-v0.21.0-darwin-amd64.tar.gz"
+      sha256 "a9ef730b4549f19b269379871fbf012b9d035d2721254cac12edf9b14b42e67e"
 
       define_method(:install) do
         bin.install 'nyx'
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.20.0/nyx-v0.20.0-darwin-arm64.tar.gz"
-      sha256 "6a90858d5ee2e7a43e0bf87378ebaa304d5dad2e65da246cce82f442fb4bdb56"
+      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.21.0/nyx-v0.21.0-darwin-arm64.tar.gz"
+      sha256 "b6c1717b766c990cf714feedb80d04cd8265d549e5a4bdeb566f2233108aac64"
 
       define_method(:install) do
         bin.install 'nyx'
@@ -28,15 +28,15 @@ class Nyx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.20.0/nyx-v0.20.0-linux-amd64.tar.gz"
-      sha256 "0ce7109baabc7765de2ab73a21ee17bd7397bf8f9fea2339c101ac4e5314fb84"
+      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.21.0/nyx-v0.21.0-linux-amd64.tar.gz"
+      sha256 "67879a9f5dfaac6a868f3e63ff4e24bcba3efd9be7b875581da962c8672e59bb"
       define_method(:install) do
         bin.install 'nyx'
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.20.0/nyx-v0.20.0-linux-arm64.tar.gz"
-      sha256 "be62986868bd54e27145fb9adfcaed3b2d7a76d9982614dc23c211e8ad5146a8"
+      url "https://github.com/nyxory/homebrew-tap/releases/download/v0.21.0/nyx-v0.21.0-linux-arm64.tar.gz"
+      sha256 "3370c8fa6b27e6572dd2ebe6daa0dfdc582b979d95cdddfb023945daa9bc2d7d"
       define_method(:install) do
         bin.install 'nyx'
       end
